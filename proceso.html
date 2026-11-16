@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Activa la interpretación estándar de HTML5. -->
+<html lang="es">
+<head>
+  <!-- Define UTF-8 para mostrar tildes y otros caracteres correctamente. -->
+  <meta charset="utf-8">
+  <!-- Adapta el área visible al ancho real de teléfonos y tabletas. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Color de marca que el navegador puede usar en su interfaz móvil. -->
+  <meta name="theme-color" content="#101b2c">
+  <!-- Descripción para buscadores sobre el proceso de trabajo de la empresa. -->
+  <meta name="description" content="Descubre cómo trabaja TecnoSoluciones para resolver las necesidades informáticas de tu empresa.">
+  <!-- Texto de la pestaña del navegador. -->
+  <title>Cómo trabajamos — TecnoSoluciones</title>
+  <!-- Preconecta al servicio de tipografías para acelerar su carga. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Carga las dos familias que se usan en las páginas. -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Estilos compartidos por el sitio; v distingue esta copia de la versión en caché. -->
+  <link rel="stylesheet" href="styles.css?v=4">
+  <!-- Script compartido para el menú y el año del pie; defer espera al HTML. -->
+  <script src="script.js" defer></script>
+</head>
+<!-- Aplica colores claros al encabezado en esta página con fondo blanco. -->
+<body class="light-page">
+  <!-- Navegación compartida entre las seis páginas del sitio. -->
+  <header class="site-header"><nav class="nav container" aria-label="Navegación principal">
+    <!-- Marca clicable que siempre lleva a la página inicial. -->
+    <a class="brand" href="index.html" aria-label="TecnoSoluciones, inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
+    <!-- Botón accesible del menú que aparece en pantallas pequeñas. -->
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
+    <!-- Enlaces de navegación; aria-current identifica la página abierta. -->
+    <div class="nav-links" id="nav-links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Quiénes somos</a><a href="tarifas.html">Tarifas</a><a href="proceso.html" aria-current="page">Cómo trabajamos</a><a class="nav-cta" href="contacto.html">Contacto <span aria-hidden="true">↗</span></a></div>
+  </nav></header>
+  <!-- Explica en orden los pasos habituales desde la primera consulta hasta la finalización. -->
+  <main><section class="process section-pad standalone-section">
+    <div class="container">
+      <!-- Encabezado y resumen del proceso. -->
+      <div class="section-heading process-heading"><div><p class="eyebrow eyebrow-dark">SENCILLO DESDE EL PRIMER DÍA</p><h1 class="page-title">Así de fácil es<br><span>trabajar juntos.</span></h1></div><p class="section-lead">Te ayudamos a resolver el problema con un proceso sencillo y transparente.</p></div>
+      <!-- Cada article describe una etapa; step-line es únicamente un separador visual aplicado con CSS. -->
+      <div class="steps">
+        <article class="step"><span class="step-index">01</span><div class="step-line"></div><h2>Entendemos la necesidad</h2><p>Nos explicas qué ocurre o qué necesita tu empresa y resolvemos tus dudas.</p></article>
+        <article class="step"><span class="step-index">02</span><div class="step-line"></div><h2>Te damos una valoración</h2><p>Revisamos el caso y te proponemos el servicio y el presupuesto adecuados.</p></article>
+        <article class="step"><span class="step-index">03</span><div class="step-line"></div><h2>Nos ponemos manos a la obra</h2><p>Realizamos el trabajo y comprobamos contigo que todo funciona correctamente.</p></article>
+      </div>
+      <!-- Acción para iniciar el proceso desde la página de contacto. -->
+      <a class="button button-outline process-cta" href="contacto.html">Cuéntanos qué necesitas <span aria-hidden="true">↗</span></a>
+    </div>
+  </section></main>
+  <!-- Pie de página compartido, con enlace a Inicio y año insertado desde JavaScript. -->
+  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html" aria-label="TecnoSoluciones, volver al inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a><p>Servicios informáticos.<br>Soporte para empresas.</p><a class="footer-top" href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year"></span> TecnoSoluciones. Todos los derechos reservados.</span><span>Informática para tu empresa.</span></div></footer>
+</body>
+</html>
