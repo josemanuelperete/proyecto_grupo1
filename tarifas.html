@@ -1,59 +1,53 @@
 <!doctype html>
-<!-- Declara el estándar HTML5 utilizado por este documento. -->
 <html lang="es">
 <head>
-  <!-- UTF-8 permite mostrar correctamente caracteres acentuados y el símbolo del euro. -->
   <meta charset="utf-8">
-  <!-- Adapta la escala de la página al ancho de cada dispositivo. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Color sugerido para la barra del navegador en dispositivos móviles compatibles. -->
-  <meta name="theme-color" content="#101b2c">
-  <!-- Descripción breve de las tarifas provisionales de los servicios. -->
-  <meta name="description" content="Consulta ejemplos provisionales de tarifas para servicios informáticos de TecnoSoluciones.">
-  <!-- Título que identifica esta página en la pestaña del navegador. -->
   <title>Tarifas — TecnoSoluciones</title>
-  <!-- Prepara la conexión al proveedor de fuentes para reducir latencia. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Tipografías compartidas en las páginas HTML. -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Reglas visuales comunes; el parámetro v permite invalidar estilos almacenados en caché. -->
-  <link rel="stylesheet" href="styles.css?v=4">
-  <!-- Funciones comunes de navegación y formulario, ejecutadas después de interpretar el HTML. -->
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<!-- La clase light-page proporciona una cabecera clara para esta página de fondo claro. -->
-<body class="light-page">
-  <!-- Barra superior compartida con enlaces a cada archivo del sitio. -->
-  <header class="site-header"><nav class="nav container" aria-label="Navegación principal">
-    <!-- Logotipo que vuelve a la página de Inicio; los cuadrados son solo decoración. -->
-    <a class="brand" href="index.html" aria-label="TecnoSoluciones, inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
-    <!-- Control para abrir y cerrar el menú compacto en móvil. -->
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
-    <!-- Lista de páginas disponibles; aria-current marca Tarifas como ubicación actual. -->
-    <div class="nav-links" id="nav-links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Quiénes somos</a><a href="tarifas.html" aria-current="page">Tarifas</a><a href="proceso.html">Cómo trabajamos</a><a class="nav-cta" href="contacto.html">Contacto <span aria-hidden="true">↗</span></a></div>
-  </nav></header>
-  <!-- Contenido principal: ejemplos orientativos con una advertencia visible de provisionalidad. -->
-  <main><section class="pricing section-pad standalone-section">
-    <div class="container">
-      <!-- Titular de tarifas y aclaración de que los importes son ejemplos a confirmar. -->
-      <div class="section-heading"><div><p class="eyebrow eyebrow-dark">TARIFAS ORIENTATIVAS</p><h1 class="page-title">Precios claros,<br><span>sin sorpresas.</span></h1></div><p class="section-lead">Estos importes son ejemplos provisionales, no tarifas vigentes. Confirma el precio final con nosotros según tu caso.</p></div>
-      <!-- Cuadrícula de tarjetas: cada una combina el tipo de trabajo, un precio de muestra y su condición. -->
-      <div class="pricing-grid">
-        <!-- Ejemplo de mano de obra para reparar un equipo; las piezas no están incluidas. -->
-        <article class="price-card"><div class="service-icon icon-code" aria-hidden="true">⚙</div><h2>Reparación de equipos</h2><p class="price">Desde 35 € <span>/ intervención</span></p><p>Mano de obra orientativa. Las piezas y el diagnóstico pueden variar según la avería.</p><a href="contacto.html">Pedir valoración <span aria-hidden="true">↗</span></a></article>
-        <!-- Ejemplo mensual de mantenimiento, sujeto al volumen y alcance del plan contratado. -->
-        <article class="price-card"><div class="service-icon icon-cloud" aria-hidden="true">⟳</div><h2>Mantenimiento informático</h2><p class="price">Desde 59 € <span>/ mes</span></p><p>Ejemplo de plan básico. El importe depende del número de equipos y servicios incluidos.</p><a href="contacto.html">Consultar plan <span aria-hidden="true">↗</span></a></article>
-        <!-- Estimación de instalación de red, pendiente de revisar espacio, materiales y necesidades. -->
-        <article class="price-card"><div class="service-icon icon-shield" aria-hidden="true">⌘</div><h2>Instalación de redes</h2><p class="price">Desde 150 € <span>/ proyecto</span></p><p>Estimación inicial sin materiales. Requiere valorar el espacio y las necesidades de conexión.</p><a href="contacto.html">Solicitar presupuesto <span aria-hidden="true">↗</span></a></article>
-        <!-- Ejemplo de cobro por hora de soporte; el precio final depende de la incidencia. -->
-        <article class="price-card"><div class="service-icon icon-support" aria-hidden="true">?</div><h2>Soporte técnico</h2><p class="price">Desde 30 € <span>/ hora</span></p><p>Precio de ejemplo; puede variar según el tipo de incidencia y la modalidad de atención.</p><a href="contacto.html">Consultar soporte <span aria-hidden="true">↗</span></a></article>
+<body>
+  <header class="cabecera">
+    <nav class="navegacion contenedor" aria-label="Navegación principal">
+      <a href="index.html"><img class="logo-img" src="tecnosoluciones.png" alt="TecnoSoluciones"></a>
+      <input class="interruptor-menu" id="interruptor-menu" type="checkbox">
+      <label class="boton-menu" for="interruptor-menu" aria-label="Menú">☰</label>
+      <div class="enlaces-menu">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Quiénes somos</a>
+        <a href="tarifas.html">Tarifas</a>
+        <a href="proceso.html">Cómo trabajamos</a>
+        <a class="enlace-destacado" href="contacto.html">Contacto ↗</a>
       </div>
-      <!-- Aviso final para que los precios de ejemplo no se confundan con tarifas aprobadas. -->
-      <p class="pricing-disclaimer">Importes ficticios de referencia, añadidos como ejemplo provisional y pendientes de aprobación por TecnoSoluciones.</p>
+    </nav>
+  </header>
+  <main>
+    <section class="espaciado-seccion">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <div>
+            <div class="etiqueta-superior">TARIFAS ORIENTATIVAS</div>
+            <h1 class="titulo-pagina">Precios claros,<br><span>sin sorpresas.</span></h1>
+          </div>
+          <p class="bajada-seccion">Ejemplos orientativos pendientes de confirmar según tu caso.</p>
+        </div>
+        <div class="cuadricula-tarifas">
+          <article class="tarjeta-precio"><h2>Reparación de equipos</h2><p class="precio">Desde 35 € <span>/ intervención</span></p><p>Mano de obra orientativa sin piezas ni diagnóstico.</p><a href="contacto.html">Pedir valoración ↗</a></article>
+          <article class="tarjeta-precio"><h2>Mantenimiento informático</h2><p class="precio">Desde 59 € <span>/ mes</span></p><p>Plan básico orientativo según número de equipos.</p><a href="contacto.html">Consultar plan ↗</a></article>
+          <article class="tarjeta-precio"><h2>Instalación de redes</h2><p class="precio">Desde 150 € <span>/ proyecto</span></p><p>Estimación inicial sin materiales según espacio.</p><a href="contacto.html">Solicitar presupuesto ↗</a></article>
+          <article class="tarjeta-precio"><h2>Soporte técnico</h2><p class="precio">Desde 30 € <span>/ hora</span></p><p>Orientativo según incidencia y modalidad.</p><a href="contacto.html">Consultar soporte ↗</a></article>
+        </div>
+        <p class="aviso-tarifas">Importes orientativos de ejemplo.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-principal">
+      <p>Servicios informáticos y soporte para empresas.</p>
+      <a href="index.html">Volver arriba ↑</a>
     </div>
-  </section></main>
-  <!-- Pie compartido: identidad de marca, vuelta a Inicio y año calculado por JavaScript. -->
-  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html" aria-label="TecnoSoluciones, volver al inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a><p>Servicios informáticos.<br>Soporte para empresas.</p><a class="footer-top" href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year"></span> TecnoSoluciones. Todos los derechos reservados.</span><span>Informática para tu empresa.</span></div></footer>
+    <div class="contenedor pie-inferior"><span>© 2026 TecnoSoluciones.</span><span>Informática para tu empresa.</span></div>
+  </footer>
 </body>
 </html>
