@@ -1,63 +1,53 @@
 <!doctype html>
-<!-- Declara un documento HTML5 para activar el modo estándar del navegador. -->
 <html lang="es">
 <head>
-  <!-- Codificación UTF-8 para conservar tildes y caracteres propios del español. -->
   <meta charset="utf-8">
-  <!-- Permite que el diseño adaptable use el ancho real de teléfonos y tabletas. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Color sugerido para la barra del navegador en dispositivos compatibles. -->
-  <meta name="theme-color" content="#101b2c">
-  <!-- Resumen de esta página que puede aparecer en resultados de búsqueda. -->
-  <meta name="description" content="Conoce TecnoSoluciones, especialistas en servicios informáticos para empresas.">
-  <!-- Título de la pestaña para identificar la página actual. -->
   <title>Quiénes somos — TecnoSoluciones</title>
-  <!-- Preconexión que reduce el tiempo necesario para descargar fuentes externas. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Familias tipográficas compartidas con el resto de páginas. -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Hoja de estilos centralizada; v identifica esta versión frente a la caché del navegador. -->
-  <link rel="stylesheet" href="styles.css?v=4">
-  <!-- Código compartido para el menú móvil y otras interacciones; defer espera al HTML. -->
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<!-- light-page activa los colores de navegación adecuados para el fondo claro de esta página. -->
-<body class="light-page">
-  <!-- Encabezado y navegación comunes al sitio; aria-label describe el propósito del nav. -->
-  <header class="site-header"><nav class="nav container" aria-label="Navegación principal">
-    <!-- El logotipo conduce a Inicio; la marca gráfica interna está oculta a lectores de pantalla. -->
-    <a class="brand" href="index.html" aria-label="TecnoSoluciones, inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
-    <!-- Botón accesible del menú móvil controlado desde script.js. -->
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
-    <!-- Enlaces a las seis páginas; aria-current marca que el usuario está en Quiénes somos. -->
-    <div class="nav-links" id="nav-links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="nosotros.html" aria-current="page">Quiénes somos</a><a href="tarifas.html">Tarifas</a><a href="proceso.html">Cómo trabajamos</a><a class="nav-cta" href="contacto.html">Contacto <span aria-hidden="true">↗</span></a></div>
-  </nav></header>
-  <!-- Contenido central de la página: presentación de la empresa y principios de atención. -->
-  <main><section class="about section-pad standalone-section">
-    <div class="container about-grid">
-      <!-- Recuadro visual sencillo, construido con texto y CSS, sin ilustraciones externas. -->
-      <div class="about-visual">
-        <div class="about-panel">
-          <span class="panel-label">TECNOSOLUCIONES</span>
+<body>
+  <header class="cabecera">
+    <nav class="navegacion contenedor" aria-label="Navegación principal">
+      <a href="index.html"><img class="logo-img" src="tecnosoluciones.png" alt="TecnoSoluciones"></a>
+      <input class="interruptor-menu" id="interruptor-menu" type="checkbox">
+      <label class="boton-menu" for="interruptor-menu" aria-label="Menú">☰</label>
+      <div class="enlaces-menu">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Quiénes somos</a>
+        <a href="tarifas.html">Tarifas</a>
+        <a href="proceso.html">Cómo trabajamos</a>
+        <a class="enlace-destacado" href="contacto.html">Contacto ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="nosotros espaciado-seccion">
+      <div class="contenedor cuadricula-nosotros">
+        <div class="panel-nosotros">
+          <img class="logo-img" src="tecnosoluciones.png" alt="TecnoSoluciones">
           <p>Informática sencilla.<br><strong>Atención cercana.</strong></p>
         </div>
-      </div>
-      <!-- Presentación textual de la actividad, el trato y el tipo de clientes de la empresa. -->
-      <div class="about-copy">
-        <p class="eyebrow">QUIÉNES SOMOS</p>
-        <h1>Tu equipo informático <span>de confianza.</span></h1>
-        <p class="about-text">En TecnoSoluciones ayudamos a otras empresas con la reparación de equipos, el mantenimiento informático, la instalación de redes y el soporte técnico. Hablamos claro y buscamos soluciones prácticas para cada necesidad.</p>
-        <!-- Ventajas breves; el símbolo de verificación es un indicador visual decorativo. -->
-        <div class="about-points">
-          <div><span class="point-check">✓</span><span><b>Atención cercana</b><small>Te explicamos cada paso con claridad.</small></span></div>
-          <div><span class="point-check">✓</span><span><b>Soluciones para empresas</b><small>Recomendaciones adaptadas a tus equipos y actividad.</small></span></div>
+        <div>
+          <div class="etiqueta-superior">QUIÉNES SOMOS</div>
+          <h1>Tu equipo informático <span>de confianza.</span></h1>
+          <p class="bajada-seccion" style="max-width:none;margin-top:14px">Ayudamos a otras empresas con reparación de equipos, mantenimiento informático, instalación de redes y soporte técnico.</p>
+          <div class="puntos-nosotros">
+            <div>✓ <strong>Atención cercana:</strong> te explicamos cada paso con claridad.</div>
+            <div>✓ <strong>Soluciones para empresas:</strong> adaptadas a tus equipos y actividad.</div>
+          </div>
+          <a class="boton boton-borde" href="proceso.html">Conoce nuestro enfoque ↗</a>
         </div>
-        <a class="button button-outline" href="proceso.html">Conoce nuestro enfoque <span aria-hidden="true">↗</span></a>
       </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-principal">
+      <p>Servicios informáticos y soporte para empresas.</p>
+      <a href="index.html">Volver arriba ↑</a>
     </div>
-  </section></main>
-  <!-- Pie compartido con navegación de regreso y año rellenado por JavaScript. -->
-  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html" aria-label="TecnoSoluciones, volver al inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a><p>Servicios informáticos.<br>Soporte para empresas.</p><a class="footer-top" href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year"></span> TecnoSoluciones. Todos los derechos reservados.</span><span>Informática para tu empresa.</span></div></footer>
+    <div class="contenedor pie-inferior"><span>© 2026 TecnoSoluciones.</span><span>Informática para tu empresa.</span></div>
+  </footer>
 </body>
 </html>
