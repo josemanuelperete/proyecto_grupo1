@@ -1,64 +1,50 @@
 <!doctype html>
-<!-- Declara que esta página usa HTML5. -->
 <html lang="es">
 <head>
-  <!-- UTF-8 mantiene correctos los caracteres del idioma español. -->
   <meta charset="utf-8">
-  <!-- Hace que la página se adapte al ancho disponible en cada pantalla. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Color sugerido para la barra del navegador en dispositivos compatibles. -->
-  <meta name="theme-color" content="#101b2c">
-  <!-- Descripción resumida de la página de contacto. -->
-  <meta name="description" content="Contacta con TecnoSoluciones para solicitar asistencia informática para tu empresa.">
-  <!-- Identifica la página en la pestaña del navegador. -->
   <title>Contacto — TecnoSoluciones</title>
-  <!-- Prepara la conexión externa antes de solicitar las fuentes. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Tipografías usadas por el resto del sitio. -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Hoja común de estilos; v cambia cuando se actualiza para evitar una copia antigua en caché. -->
-  <link rel="stylesheet" href="styles.css?v=4">
-  <!-- Script compartido para el menú y para procesar el formulario de esta página. -->
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Barra de navegación común; en esta página conserva el estilo oscuro para combinar con Contacto. -->
-  <header class="site-header"><nav class="nav container" aria-label="Navegación principal">
-    <!-- El logotipo conduce a Inicio; la marca geométrica es decorativa. -->
-    <a class="brand" href="index.html" aria-label="TecnoSoluciones, inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
-    <!-- Botón móvil; aria-expanded cambia entre abierto y cerrado desde JavaScript. -->
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
-    <!-- Enlaces a las páginas; aria-current marca Contacto como destino actual. -->
-    <div class="nav-links" id="nav-links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Quiénes somos</a><a href="tarifas.html">Tarifas</a><a href="proceso.html">Cómo trabajamos</a><a class="nav-cta" href="contacto.html" aria-current="page">Contacto <span aria-hidden="true">↗</span></a></div>
-  </nav></header>
-  <!-- Sección de contacto con texto informativo y formulario de consulta. -->
-  <main><section class="contact section-pad standalone-section">
-    <div class="container contact-wrap">
-      <!-- Introducción breve que explica qué información enviar y qué esperar. -->
-      <div class="contact-copy">
-        <p class="eyebrow">CONTACTO</p>
-        <h1>¿Necesitas ayuda<br><span>informática?</span></h1>
-        <p>Cuéntanos qué necesita tu empresa o qué incidencia tienes. Te responderemos para valorar el siguiente paso.</p>
-        <div class="contact-note"><span class="contact-note-icon">✳</span><span>Consulta sin compromiso.</span></div>
+  <header class="cabecera">
+    <nav class="navegacion contenedor" aria-label="Navegación principal">
+      <a href="index.html"><img class="logo-img" src="tecnosoluciones.png" alt="TecnoSoluciones"></a>
+      <input class="interruptor-menu" id="interruptor-menu" type="checkbox">
+      <label class="boton-menu" for="interruptor-menu" aria-label="Menú">☰</label>
+      <div class="enlaces-menu">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Quiénes somos</a>
+        <a href="tarifas.html">Tarifas</a>
+        <a href="proceso.html">Cómo trabajamos</a>
+        <a class="enlace-destacado" href="contacto.html">Contacto ↗</a>
       </div>
-      <!-- El formulario se valida en el navegador; script.js prepara un enlace de correo.
-           No se envía al servidor y requiere definir contactEmail en script.js. -->
-      <form class="contact-form" id="contact-form">
-        <!-- Cada label está vinculado a su control por medio de for e id; required exige el dato. -->
-        <div class="form-row"><label for="name">Tu nombre</label><input id="name" name="name" type="text" placeholder="¿Cómo te llamas?" autocomplete="name" required></div>
-        <!-- type=email activa la validación básica de dirección de correo del navegador. -->
-        <div class="form-row"><label for="email">Tu correo</label><input id="email" name="email" type="email" placeholder="nombre@empresa.com" autocomplete="email" required></div>
-        <!-- textarea permite escribir una consulta más extensa que en un input normal. -->
-        <div class="form-row"><label for="message">¿En qué podemos ayudarte?</label><textarea id="message" name="message" rows="3" placeholder="Cuéntanos brevemente tu necesidad..." required></textarea></div>
-        <!-- El type submit inicia el evento que escucha script.js. -->
-        <button class="button button-lime form-submit" type="submit">Enviar consulta <span aria-hidden="true">↗</span></button>
-        <!-- aria-live anuncia los mensajes de estado que JavaScript escriba aquí. -->
-        <p class="form-note" id="form-note" aria-live="polite">El formulario está pendiente de configurar el correo de contacto.</p>
-      </form>
+    </nav>
+  </header>
+  <main>
+    <section class="contacto espaciado-seccion">
+      <div class="contenedor contenedor-contacto">
+        <div>
+          <div class="etiqueta-superior">CONTACTO</div>
+          <h1>¿Necesitas ayuda<br><span>informática?</span></h1>
+          <p class="intro-portada">Cuéntanos qué necesita tu empresa o qué incidencia tienes. Consulta sin compromiso.</p>
+        </div>
+        <form class="formulario-contacto" action="mailto:" method="post" enctype="text/plain">
+          <div class="fila-formulario"><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" type="text" required></div>
+          <div class="fila-formulario"><label for="correo">Tu correo</label><input id="correo" name="correo" type="email" required></div>
+          <div class="fila-formulario"><label for="mensaje">¿En qué podemos ayudarte?</label><textarea id="mensaje" name="mensaje" rows="3" required></textarea></div>
+          <button class="boton boton-lima" type="submit" style="width:100%;justify-content:space-between">Enviar consulta ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-principal">
+      <p>Servicios informáticos y soporte para empresas.</p>
+      <a href="index.html">Volver arriba ↑</a>
     </div>
-  </section></main>
-  <!-- Pie compartido con vuelta a Inicio y año calculado por el script. -->
-  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html" aria-label="TecnoSoluciones, volver al inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a><p>Servicios informáticos.<br>Soporte para empresas.</p><a class="footer-top" href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year"></span> TecnoSoluciones. Todos los derechos reservados.</span><span>Informática para tu empresa.</span></div></footer>
+    <div class="contenedor pie-inferior"><span>© 2026 TecnoSoluciones.</span><span>Informática para tu empresa.</span></div>
+  </footer>
 </body>
 </html>
