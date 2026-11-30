@@ -1,57 +1,52 @@
 <!doctype html>
-<!-- Activa el modo estándar HTML5 en todos los navegadores modernos. -->
 <html lang="es">
 <head>
-  <!-- Juego de caracteres necesario para mostrar correctamente el español. -->
   <meta charset="utf-8">
-  <!-- Hace que el viewport coincida con el ancho físico de móviles y tabletas. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Color sugerido para la interfaz del navegador móvil. -->
-  <meta name="theme-color" content="#101b2c">
-  <!-- Descripción resumida de los servicios ofrecidos, útil para buscadores. -->
-  <meta name="description" content="Servicios de reparación de equipos, mantenimiento informático, redes y soporte técnico de TecnoSoluciones.">
-  <!-- Nombre de esta página en la pestaña del navegador. -->
   <title>Servicios — TecnoSoluciones</title>
-  <!-- Prepara la conexión a Google Fonts antes de pedir las familias tipográficas. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Fuentes de texto y titulares compartidas con las otras páginas del sitio. -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Estilos globales; el número de versión ayuda a evitar caché antigua. -->
-  <link rel="stylesheet" href="styles.css?v=4">
-  <!-- Interacciones del menú móvil y utilidades compartidas; defer evita bloquear el HTML. -->
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<!-- light-page cambia a cabecera clara, apropiada para páginas con fondo claro. -->
-<body class="light-page">
-  <!-- Cabecera común presente en todas las páginas del sitio. -->
-  <header class="site-header"><nav class="nav container" aria-label="Navegación principal">
-    <!-- Logotipo enlazado a la portada; sus cuadrados son decorativos y no se leen en voz alta. -->
-    <a class="brand" href="index.html" aria-label="TecnoSoluciones, inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
-    <!-- Botón hamburguesa: JavaScript actualiza su etiqueta y el estado aria-expanded. -->
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
-    <!-- Navegación entre archivos HTML; aria-current informa que Servicios está abierta. -->
-    <div class="nav-links" id="nav-links"><a href="index.html">Inicio</a><a href="servicios.html" aria-current="page">Servicios</a><a href="nosotros.html">Quiénes somos</a><a href="tarifas.html">Tarifas</a><a href="proceso.html">Cómo trabajamos</a><a class="nav-cta" href="contacto.html">Contacto <span aria-hidden="true">↗</span></a></div>
-  </nav></header>
-  <!-- Único contenido principal de esta página: cuadrícula de servicios. -->
-  <main><section class="services section-pad standalone-section">
-    <div class="container">
-      <!-- Título de sección y resumen que explican el alcance general del servicio. -->
-      <div class="section-heading"><div><p class="eyebrow eyebrow-dark">LO QUE HACEMOS</p><h1 class="page-title">Informática que<br><span>no te frena.</span></h1></div><p class="section-lead">Desde una reparación puntual hasta el cuidado diario de tus equipos y redes.</p></div>
-      <!-- La cuadrícula coloca cuatro tarjetas en escritorio y se reorganiza en pantallas pequeñas. -->
-      <div class="service-grid">
-        <!-- Cada article representa un servicio independiente; el icono es decorativo y el enlace conduce al contacto. -->
-        <article class="service-card"><div class="service-icon icon-code" aria-hidden="true">⚙</div><span class="service-number">01</span><h2>Reparación de equipos</h2><p>Diagnóstico y reparación de ordenadores y periféricos para volver al trabajo cuanto antes.</p><a href="contacto.html" aria-label="Consultar sobre reparación de equipos">Consultar servicio <span aria-hidden="true">↗</span></a></article>
-        <!-- Servicio preventivo: revisiones que ayudan a reducir fallos y tiempos sin actividad. -->
-        <article class="service-card"><div class="service-icon icon-cloud" aria-hidden="true">⟳</div><span class="service-number">02</span><h2>Mantenimiento informático</h2><p>Revisiones preventivas y puesta a punto para reducir averías e interrupciones.</p><a href="contacto.html" aria-label="Consultar sobre mantenimiento informático">Consultar servicio <span aria-hidden="true">↗</span></a></article>
-        <!-- Servicio de instalación y configuración de conexiones de red para la empresa. -->
-        <article class="service-card"><div class="service-icon icon-shield" aria-hidden="true">⌘</div><span class="service-number">03</span><h2>Instalación de redes</h2><p>Instalamos y configuramos redes cableadas y Wi-Fi para conectar tu espacio de trabajo.</p><a href="contacto.html" aria-label="Consultar sobre instalación de redes">Consultar servicio <span aria-hidden="true">↗</span></a></article>
-        <!-- Servicio de asistencia para problemas cotidianos; enlace descriptivo para accesibilidad. -->
-        <article class="service-card"><div class="service-icon icon-support" aria-hidden="true">?</div><span class="service-number">04</span><h2>Soporte técnico</h2><p>Atendemos incidencias y dudas de tu equipo con un trato directo y claro.</p><a href="contacto.html" aria-label="Consultar sobre soporte técnico">Consultar servicio <span aria-hidden="true">↗</span></a></article>
+<body>
+  <header class="cabecera">
+    <nav class="navegacion contenedor" aria-label="Navegación principal">
+      <a href="index.html"><img class="logo-img" src="tecnosoluciones.png" alt="TecnoSoluciones"></a>
+      <input class="interruptor-menu" id="interruptor-menu" type="checkbox">
+      <label class="boton-menu" for="interruptor-menu" aria-label="Menú">☰</label>
+      <div class="enlaces-menu">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Quiénes somos</a>
+        <a href="tarifas.html">Tarifas</a>
+        <a href="proceso.html">Cómo trabajamos</a>
+        <a class="enlace-destacado" href="contacto.html">Contacto ↗</a>
       </div>
+    </nav>
+  </header>
+  <main>
+    <section class="espaciado-seccion">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <div>
+            <div class="etiqueta-superior">LO QUE HACEMOS</div>
+            <h1 class="titulo-pagina">Informática que<br><span>no te frena.</span></h1>
+          </div>
+          <p class="bajada-seccion">Desde una reparación puntual hasta el cuidado diario de tus equipos y redes.</p>
+        </div>
+        <div class="cuadricula-servicios">
+          <article class="tarjeta-servicio"><span class="numero-servicio">01</span><h2>Reparación de equipos</h2><p>Diagnóstico y reparación de ordenadores y periféricos para volver al trabajo cuanto antes.</p><a href="contacto.html">Consultar servicio ↗</a></article>
+          <article class="tarjeta-servicio"><span class="numero-servicio">02</span><h2>Mantenimiento informático</h2><p>Revisiones preventivas y puesta a punto para reducir averías e interrupciones.</p><a href="contacto.html">Consultar servicio ↗</a></article>
+          <article class="tarjeta-servicio"><span class="numero-servicio">03</span><h2>Instalación de redes</h2><p>Instalamos y configuramos redes cableadas y Wi-Fi para conectar tu espacio de trabajo.</p><a href="contacto.html">Consultar servicio ↗</a></article>
+          <article class="tarjeta-servicio"><span class="numero-servicio">04</span><h2>Soporte técnico</h2><p>Atendemos incidencias y dudas de tu equipo con un trato directo y claro.</p><a href="contacto.html">Consultar servicio ↗</a></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-principal">
+      <p>Servicios informáticos y soporte para empresas.</p>
+      <a href="index.html">Volver arriba ↑</a>
     </div>
-  </section></main>
-  <!-- Pie compartido: el enlace vuelve a Inicio y JavaScript rellena el año automáticamente. -->
-  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html" aria-label="TecnoSoluciones, volver al inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a><p>Servicios informáticos.<br>Soporte para empresas.</p><a class="footer-top" href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year"></span> TecnoSoluciones. Todos los derechos reservados.</span><span>Informática para tu empresa.</span></div></footer>
+    <div class="contenedor pie-inferior"><span>© 2026 TecnoSoluciones.</span><span>Informática para tu empresa.</span></div>
+  </footer>
 </body>
 </html>
