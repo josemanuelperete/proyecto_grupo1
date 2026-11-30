@@ -1,106 +1,62 @@
 <!doctype html>
-<!-- Indica al navegador que el documento sigue el estándar HTML5. -->
 <html lang="es">
 <head>
-  <!-- Define la codificación para que se representen correctamente tildes y otros caracteres. -->
   <meta charset="utf-8">
-  <!-- Ajusta la página al ancho real del dispositivo y habilita el diseño adaptable en móviles. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Sugiere el color de la barra del navegador en dispositivos que admiten este metadato. -->
-  <meta name="theme-color" content="#101b2c">
-  <!-- Resumen que los buscadores pueden mostrar en los resultados de esta página. -->
   <meta name="description" content="TecnoSoluciones ofrece reparación de equipos, mantenimiento informático, instalación de redes y soporte técnico para empresas.">
-  <!-- Título que aparece en la pestaña del navegador. -->
   <title>TecnoSoluciones — Informática para tu empresa</title>
-  <!-- Preconecta con el servicio de tipografías para acelerar la descarga de fuentes. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Carga DM Sans para el texto general y Manrope para los titulares. -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Hoja de estilos común; el parámetro v permite solicitar una versión nueva al actualizarla. -->
-  <link rel="stylesheet" href="styles.css?v=4">
-  <!-- defer descarga el script sin bloquear el HTML y lo ejecuta cuando el documento está listo. -->
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Cabecera de navegación. La clase site-header aplica el estilo oscuro de la portada. -->
-  <header class="site-header">
-    <!-- El nav agrupa los enlaces del sitio; aria-label nombra la navegación para lectores de pantalla. -->
-    <nav class="nav container" aria-label="Navegación principal">
-      <!-- La marca enlaza con la portada; sus aria-label y aria-hidden describen u ocultan partes decorativas. -->
-      <a class="brand" href="index.html" aria-label="TecnoSoluciones, inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
-      <!-- Control del menú móvil: aria-expanded comunica su estado y aria-controls identifica el panel que abre. -->
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
-      <!-- Cada enlace abre una página independiente; aria-current marca que esta es la página actual. -->
-      <div class="nav-links" id="nav-links">
-        <a href="index.html" aria-current="page">Inicio</a>
+  <header class="cabecera">
+    <nav class="navegacion contenedor" aria-label="Navegación principal">
+      <a href="index.html"><img class="logo-img" src="tecnosoluciones.png" alt="TecnoSoluciones"></a>
+      <input class="interruptor-menu" id="interruptor-menu" type="checkbox">
+      <label class="boton-menu" for="interruptor-menu" aria-label="Menú">☰</label>
+      <div class="enlaces-menu">
+        <a href="index.html">Inicio</a>
         <a href="servicios.html">Servicios</a>
         <a href="nosotros.html">Quiénes somos</a>
         <a href="tarifas.html">Tarifas</a>
         <a href="proceso.html">Cómo trabajamos</a>
-        <a class="nav-cta" href="contacto.html">Contacto <span aria-hidden="true">↗</span></a>
+        <a class="enlace-destacado" href="contacto.html">Contacto ↗</a>
       </div>
     </nav>
   </header>
-  <!-- Contenido principal de la portada; solo debe haber un main por página. -->
   <main>
-    <!-- Presentación principal: mensaje de bienvenida, acciones y resumen de los servicios. -->
-    <section class="hero" id="inicio">
-      <!-- Cuadrícula de dos columnas en escritorio que se apila en pantallas pequeñas. -->
-      <div class="hero-grid container">
-        <!-- Texto principal con una frase de marca, explicación y enlaces de acción. -->
-        <div class="hero-copy">
-          <!-- Eyebrow es una etiqueta corta que antecede al titular; status-dot es decorativo. -->
-          <div class="eyebrow"><span class="status-dot"></span> INFORMÁTICA PARA EMPRESAS</div>
-          <!-- Titular principal: span permite resaltar la última palabra con el color de acento. -->
+    <section class="portada">
+      <div class="cuadricula-portada contenedor">
+        <div>
+          <div class="etiqueta-superior">INFORMÁTICA PARA EMPRESAS</div>
           <h1>Tu empresa en buenas <span>manos.</span></h1>
-          <!-- Explicación breve de lo que hace la empresa. -->
-          <p class="hero-intro">Reparamos tus equipos, cuidamos tu infraestructura y resolvemos tus incidencias para que puedas centrarte en tu negocio.</p>
-          <!-- Acciones principales hacia las páginas de contacto y servicios. -->
-          <div class="hero-actions">
-            <a class="button button-lime" href="contacto.html">Solicita asistencia <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="servicios.html">Ver nuestros servicios <span aria-hidden="true">↓</span></a>
-          </div>
-          <!-- Prueba visual compacta que refuerza el mensaje de atención cercana. -->
-          <div class="hero-proof">
-            <div class="avatar-stack" aria-hidden="true"><span>IT</span></div>
-            <p><strong>Soporte cercano</strong><br>Soluciones prácticas para tu empresa.</p>
+          <p class="intro-portada">Reparamos tus equipos, cuidamos tu infraestructura y resolvemos tus incidencias para que puedas centrarte en tu negocio.</p>
+          <div class="acciones-portada">
+            <a class="boton boton-lima" href="contacto.html">Solicita asistencia ↗</a>
+            <a href="servicios.html">Ver servicios ↓</a>
           </div>
         </div>
-        <!-- Tarjeta informativa sencilla que enumera los cuatro servicios; no es una gráfica real. -->
-        <div class="hero-art">
-          <div class="hero-services-card">
-            <!-- Etiqueta pequeña que introduce el contenido de esta tarjeta. -->
-            <p class="hero-card-label">SERVICIOS PARA TU EMPRESA</p>
-            <!-- Titular secundario de la tarjeta; span resalta la segunda frase. -->
-            <h2>Todo en orden.<br><span>Seguimos contigo.</span></h2>
-            <!-- Lista ordenada visualmente mediante números decorativos ocultos a lectores de pantalla. -->
-            <ul>
-              <li><span aria-hidden="true">01</span> Reparación de equipos</li>
-              <li><span aria-hidden="true">02</span> Mantenimiento informático</li>
-              <li><span aria-hidden="true">03</span> Instalación de redes</li>
-              <li><span aria-hidden="true">04</span> Soporte técnico</li>
-            </ul>
-          </div>
+        <div class="tarjeta-servicios-portada">
+          <div class="etiqueta-superior">SERVICIOS PARA TU EMPRESA</div>
+          <h2>Todo en orden.<br><span>Seguimos contigo.</span></h2>
+          <ul>
+            <li><span>01</span> Reparación de equipos</li>
+            <li><span>02</span> Mantenimiento informático</li>
+            <li><span>03</span> Instalación de redes</li>
+            <li><span>04</span> Soporte técnico</li>
+          </ul>
         </div>
-      </div>
-      <!-- Franja inferior con palabras clave; los i separan visualmente los conceptos. -->
-      <div class="hero-bottom container">
-        <span>SERVICIO TÉCNICO PARA EMPRESAS</span>
-        <div class="hero-tags"><span>Reparación</span><i></i><span>Mantenimiento</span><i></i><span>Redes</span></div>
       </div>
     </section>
   </main>
-  <!-- Pie compartido con marca, enlace de regreso y año actualizado por JavaScript. -->
-  <footer class="footer">
-    <div class="container footer-main">
-      <!-- Segunda aparición de la marca, que también devuelve a Inicio. -->
-      <a class="brand footer-brand" href="index.html" aria-label="TecnoSoluciones, volver al inicio"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Tecno<span class="brand-light">Soluciones</span></span></a>
-      <p>Servicios informáticos.<br>Soporte para empresas.</p>
-      <a class="footer-top" href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a>
+  <footer class="pie">
+    <div class="contenedor pie-principal">
+      <p>Servicios informáticos y soporte para empresas.</p>
+      <a href="index.html">Volver arriba ↑</a>
     </div>
-    <!-- El span year recibe el año actual desde script.js; el resto del texto permanece fijo. -->
-    <div class="container footer-bottom"><span>© <span id="year"></span> TecnoSoluciones. Todos los derechos reservados.</span><span>Informática para tu empresa.</span></div>
+    <div class="contenedor pie-inferior">
+      <span>© 2026 TecnoSoluciones. Todos los derechos reservados.</span>
+      <span>Informática para tu empresa.</span>
+    </div>
   </footer>
 </body>
 </html>
